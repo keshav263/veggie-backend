@@ -1,6 +1,6 @@
 const Stripe = require("stripe");
 const stripe = Stripe(
- STRIPE_SECRET_KEY
+ process.env.STRIPE_SECRET_KEY
 );
 const express = require("express");
 
