@@ -35,5 +35,4 @@ router.post("/pay-with-card", async (req, res) => {
 
 module.exports = router;
 
-// Test Secret Key
-// sk_test_51HfMg9LZnc45DmOrQ6y9RGGE94OdMp5AC5TX379dBvNulgIzOFG3SMfK8YDf4SRkmdb4xxH5eb4JFXDflVzSBrqm00LuODTrWN;
+
